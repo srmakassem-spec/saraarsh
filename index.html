@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara's Calculator - Rapunzel Theme</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+   
+</head>
+
+<body class="bg-gradient-to-b from-[#EADCF8] to-[#F9F4E7] text-[#4B306A] min-h-screen flex items-center justify-center p-4">
+
+    <div class="absolute top-4 left-4 bg-[#D6B7F0] text-[#4B306A] rounded-xl shadow-lg px-4 py-2 text-sm font-medium border border-[#C9A7E4]">
+        <p>Nama: <span class="font-semibold">Sara Roshdy Mohamed Aboel Kassem</span></p>
+        <p>NIM: <span class="font-semibold">1710624073</span></p>
+    </div>
+
+    <div class="flex items-center gap-6">
+        <!-- Gambar Rapunzel -->
+        <img src="download (23).jpeg" alt="Rapunzel" class="w-48 md:w-64 drop-shadow-lg rounded-xl">
+
+        <!-- Kalkulator -->
+        <div class="w-full max-w-sm bg-[#C9A7E4] rounded-2xl shadow-2xl p-6 space-y-4 border-2 border-[#F3E5AB]">
+            
+            <div>
+                <img id="statusImage" 
+                     src="https://placehold.co/400x70/C9A7E4/F3E5AB?text=Rapunzel+Calculator" 
+                     alt="Status Kalkulator"
+                     class="w-full rounded-lg transition-all duration-300 ease-in-out shadow-inner">
+            </div>
+
+            <div class="bg-[#F3E5AB] rounded-lg p-3 shadow-inner">
+                <input type="text" id="display" 
+                       class="w-full bg-transparent text-right text-5xl font-mono text-[#4B306A] border-0 outline-none p-2" 
+                       readonly 
+                       placeholder="0">
+            </div>
+
+            <div class="grid grid-cols-4 gap-3">
+                <button data-value="C" class="btn-calc text-2xl font-bold bg-[#E6B7C8] hover:bg-[#E8C3D1] rounded-lg p-5 shadow-md text-white">C</button>
+                <button data-value="DEL" class="btn-calc text-2xl font-bold bg-[#B792E3] hover:bg-[#C1A3E7] rounded-lg p-5 shadow-md text-white">DEL</button>
+                <button data-value="%" class="btn-calc text-2xl font-bold bg-[#B792E3] hover:bg-[#C1A3E7] rounded-lg p-5 shadow-md text-white">%</button>
+                <button data-value="/" class="btn-calc text-2xl font-bold bg-[#F3E5AB] hover:bg-[#F6EDC5] rounded-lg p-5 shadow-md text-[#4B306A]">/</button>
+
+                <button data-value="7" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">7</button>
+                <button data-value="8" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">8</button>
+                <button data-value="9" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">9</button>
+                <button data-value="*" class="btn-calc text-2xl font-bold bg-[#F3E5AB] hover:bg-[#F6EDC5] rounded-lg p-5 shadow-md text-[#4B306A]">*</button>
+
+                <button data-value="4" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">4</button>
+                <button data-value="5" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">5</button>
+                <button data-value="6" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">6</button>
+                <button data-value="-" class="btn-calc text-2xl font-bold bg-[#F3E5AB] hover:bg-[#F6EDC5] rounded-lg p-5 shadow-md text-[#4B306A]">-</button>
+
+                <button data-value="1" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">1</button>
+                <button data-value="2" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">2</button>
+                <button data-value="3" class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">3</button>
+                <button data-value="+" class="btn-calc text-2xl font-bold bg-[#F3E5AB] hover:bg-[#F6EDC5] rounded-lg p-5 shadow-md text-[#4B306A]">+</button>
+
+                <button data-value="0" class="btn-calc col-span-2 text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">0</button>
+                <button data-value="." class="btn-calc text-2xl font-bold bg-[#B68FD9] hover:bg-[#C4A4E1] rounded-lg p-5 shadow-md text-white">.</button>
+                <button data-value="=" class="btn-calc text-2xl font-bold bg-[#E6B7C8] hover:bg-[#E8C3D1] rounded-lg p-5 shadow-md text-white">=</button>
+            </div>
+        </div>
+    </div>
+
+<script src="JS.js"></script>
+</body>
+</html>
